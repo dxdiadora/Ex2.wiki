@@ -16,4 +16,4 @@ we creaeted DWGraph_Algo class to implement dw_graph_algorithms interface, using
 * isConnected() - this method returns true if and only if there is a valid path from every node to each other.
 * shortestPathDist(int src, int dest) - this method gets a src node and a dest node and returns (by using Dijkstra method) the length of the shortest path between src to dest.
 * shortestPath(int src, int dest) - this method gets a src node and a dest node and returns (by using Dijkstra method)  a list of the shortest path between the two given nodes.
-
+* save/load (String file) - this methods save/load a directed weighted graph in JSON format. 
