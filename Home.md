@@ -1,6 +1,8 @@
 Welcome to the Ex2 - Pokemon Game!
 
 # about our project
-* bla
+this project is part of oop course in ariel university.....
+.....
+....
 
 
