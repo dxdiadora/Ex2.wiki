@@ -1,6 +1,10 @@
 # background (server,CLpokemon....arenas,levels)
-* arena 
-* cl pokemon
+* Based on our ready Data Structure, we were given a structure of a Pokemon Game , in which we had to inspect, review and plan our Strategy to acquire greater score. 
+* 
+* The Arena is a 'Place' which allows multiple pokmons and agents to chase them, the arena holds all the game data based on these classes :
+> directed_weighted_graph - This class which represents the base area including paths (edges) between locations.
+> CL_Agent - This class represents our agents on the graph, which we had to find a strategy for our agents using various methods
+> CL_Pokemon - This class is the game Target, every Object stands in a location between 2 nodes of the graph in both ways, and every time an agent grabs the pokemon, they appear in another place (Server decision).
 
 #  Our Algorithm:
 * Using our Dijstra algorithm, we filled our hashmaps with relevant graph data including shortest paths from every node to each other in the graph.
