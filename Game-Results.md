@@ -1,1 +1,1 @@
-![Results](data/Results.png)
+![Results](https://github.com/dxdiadora/Ex2/blob/main/data/Results.png)
