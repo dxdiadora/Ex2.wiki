@@ -7,7 +7,9 @@ We used hashmaps to contain the graph data:
 
 We implemented the DS using the following Classes:
 * Node_Data - implements node_data interface to support all the data needed for a node in a directed weighted graph. also contains an inner GeoLocation class that implements geo_location interface to support all the data needed for a location in a directed weighted graph.
+
 * EdgeData -  implements edge_data interface to support all the data needed for an edge in a directed weighted graph.
+
 * DWGraph_DS- implements directed_weighted_graph interface to support all the methods needed for creating and changing a directed weighted graph.
 
 # Algorithms
