@@ -23,5 +23,9 @@ In order to find all the easiest directions, lowest weights we implemented 2 met
 * By inspecting our algorithm, we noticed a scenario when most of the pokemons could appear close to each other (Special scenario), in that case, we sent our fastest agent to that location, using the next method to discover how many pokemons around a location:
 > * NearbyPoke() - this method counts how many pokemons are "Epsilon" far away from a desired location in the graph.
 > * Midweight() - this method computes "Epsilon" - in order to find a good "Epsilon" for NearbyPoke.
-## Moving Agents proccess.
+## Moving Agents process.
 The process of the game is based on 1 main function, that gives orders to every Agent, using all of our Data to compute good targets for every agent.
+Our idea was to make a smart decision about each agent.
+The method MoveAgent and how it works:
+> *  moveAgants: every run, at first get all Data from server, keep track on currently available pokemons, decide whether to go to a special location, or normal.
+if theres a place with many pokemons around, fastest agent will go there. If there is no group of pokemons, give orders by default (agent - closest pokemon)
